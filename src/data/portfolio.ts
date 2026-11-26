@@ -22,8 +22,21 @@ export const stats = [
 
 export const experiences = [
   {
+    year: "2025",
+    period: "Oct 2025 — Present",
+    location: "Sri Lanka — Part-Time",
+    company: "LankaServer (Pvt) Ltd",
+    role: "Full Stack Developer",
+    bullets: [
+      "Contribute to the development of the LankaServer web application using React for the front end, Node.js for server-side logic, and Supabase for application data",
+      "Develop and update user-facing components in React and connect front-end interactions with back-end application logic",
+      "Work across the React interface, Node.js back end, and Supabase data layer when implementing features and updating existing workflows",
+      "Troubleshoot issues across the application and verify that feature updates and bug fixes work in the affected workflows",
+    ],
+  },
+  {
     year: "2024",
-    period: "Oct 2024 — Sep 2026",
+    period: "Oct 2024 — Sep 2025",
     location: "Dubai, UAE — Remote",
     company: "Velo Cucina Home Furniture Trading Co LLC",
     role: "IT Support Engineer",
@@ -41,7 +54,7 @@ export const experiences = [
     period: "Sep 2023 — Sep 2024",
     location: "Sri Lanka — On-site",
     company: "BOHAR Solutions (PVT) Ltd.",
-    role: "Software Engineer Intern",
+    role: "Software Engineer",
     bullets: [
       "Developed and maintained web applications using Laravel and MySQL in a production environment",
       "Collaborated with cross-functional teams to gather requirements, design features, and deliver on schedule",
@@ -50,6 +63,7 @@ export const experiences = [
     ],
   },
 ];
+
 
 export const skillGroups = [
   {
@@ -64,7 +78,7 @@ export const skillGroups = [
   },
   {
     label: "Databases",
-    skills: ["MySQL", "MongoDB", "Firebase"],
+    skills: ["MySQL", "MongoDB", "Firebase", "Supabase"],
     highlight: ["MySQL"],
   },
   {
