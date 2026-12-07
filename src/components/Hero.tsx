@@ -145,6 +145,13 @@ export default function Hero() {
               </span>
             ))}
           </motion.div>
+           <motion.p
+            {...fadeUp(0.6)}
+            className="text-[10px] tracking-[0.12em] uppercase mb-8"
+            style={{ fontFamily: "'JetBrains Mono',monospace", color: "var(--text2)" }}
+          >
+            Sri Lankan · In UAE on Visit Visa · Available for Immediate Joining
+          </motion.p>
 
           {/* Description */}
           <motion.p

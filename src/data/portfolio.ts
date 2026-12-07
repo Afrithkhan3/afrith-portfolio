@@ -6,7 +6,7 @@ export const personal = {
   phone: "+94 769 986 699",
   linkedin: "https://linkedin.com/in/mohamedafrith-khan-7a59b1242/",
   github: "https://github.com/Afrithkhan3",
-  location: "Sri Lanka",
+  location: "UAE (Visit Visa)",
   dob: "09 August 1999",
   nationality: "Sri Lankan",
   relocate: ["UAE", "Qatar", "Saudi Arabia", "Kuwait", "Oman"],
