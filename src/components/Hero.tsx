@@ -145,6 +145,9 @@ export default function Hero() {
               </span>
             ))}
           </motion.div>
+
+           
+          
            <motion.p
             {...fadeUp(0.6)}
             className="text-[10px] tracking-[0.12em] uppercase mb-8"
