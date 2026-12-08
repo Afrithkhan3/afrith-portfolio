@@ -3,7 +3,7 @@ export const personal = {
   initials: "MAK",
   title: "Software Engineer",
   email: "afrith.arf@gmail.com",
-  phone: "+94 769 986 699",
+  phone: "+971 509037072",
   linkedin: "https://linkedin.com/in/mohamedafrith-khan-7a59b1242/",
   github: "https://github.com/Afrithkhan3",
   location: "UAE (Visit Visa)",
