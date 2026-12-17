@@ -15,7 +15,7 @@ export const personal = {
 
 export const stats = [
   { num: "4+", label: "Years", sub: "Professional experience" },
-  { num: "5+", label: "Projects", sub: "Shipped end-to-end" },
+  { num: "6+", label: "Projects", sub: "Shipped end-to-end" },
   { num: "2", label: "Roles", sub: "Dev + IT Support" },
   { num: "4", label: "Languages", sub: "EN · TA · AR · SI" },
 ];
@@ -83,7 +83,7 @@ export const skillGroups = [
   },
   {
     label: "Tools & DevOps",
-    skills: ["Git / GitHub", "Postman", "Figma", "VS Code", "AWS", "Azure"],
+    skills: ["Git / GitHub", "Postman", "Figma", "VS Code", "AWS", "Azure","WordPress"],
     highlight: [],
   },
   {
@@ -123,6 +123,13 @@ export const projects = [
     title: "School Information Management System",
     stack: "Java · MySQL · JSP",
     desc: "Comprehensive institutional system managing student records, academic data, and staff administration.",
+  },
+  {
+    num: "06",
+    title: "XFit Gym Website",
+    stack: "WordPress · Elementor · PHP",
+    desc: "Live WordPress project (Dec 2026): gym website with fitness program and branch listings, navigation and membership enquiry options, customized and published.",
+    url: "https://xfit2.ak-tech.online/",
   },
 ];
 
@@ -171,7 +178,6 @@ export const certifications = [
   url: "https://coursera.org/verify/OJXOXF2FUFES",
   color: "#4285F4",
 },
-
   {
     title: "SkillUP 101 — Java",
     issuer: "EDUCBA",
@@ -240,6 +246,7 @@ export const techSkills = [
   { name: "AWS", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" },
   { name: "Azure", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" },
   { name: "C++", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" },
+  { name: "WordPress", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/wordpress/wordpress-plain.svg" },
   { name: "Android", icon: "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg" },
 ];
 
