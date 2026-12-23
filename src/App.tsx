@@ -1,4 +1,6 @@
 import Cursor from "./components/Cursor";
+import Preloader from "./components/Preloader";
+import ScrollProgress from "./components/ScrollProgress";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Marquee from "./components/Marquee";
@@ -15,6 +17,8 @@ export default function App() {
   return (
     <div className="relative">
       <div className="noise-overlay" />
+      <Preloader />
+      <ScrollProgress />
       <Cursor />
       <Navbar />
       <main>

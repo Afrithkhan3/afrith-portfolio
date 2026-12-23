@@ -1,3 +1,4 @@
+import type React from "react";
 import { useReveal } from "../hooks/useReveal";
 import { skillGroups } from "../data/portfolio";
 
@@ -37,7 +38,7 @@ export default function Skills() {
         </p>
 
         <div className="space-y-10">
-          {skillGroups.map((group) => (
+          {skillGroups.map((group, gi) => (
             <div key={group.label}>
               <div
                 className="font-mono text-[9px] tracking-[0.18em] uppercase mb-4"
@@ -46,10 +47,11 @@ export default function Skills() {
                 {group.label}
               </div>
               <div className="flex flex-wrap gap-2">
-                {group.skills.map((skill) => (
+                {group.skills.map((skill, si) => (
                   <span
                     key={skill}
-                    className={`chip ${group.highlight.includes(skill) ? "active" : ""}`}
+                    className={`chip chip-pop ${group.highlight.includes(skill) ? "active" : ""}`}
+                    style={{ "--d": `${gi * 0.12 + si * 0.04}s` } as React.CSSProperties}
                   >
                     {skill}
                   </span>

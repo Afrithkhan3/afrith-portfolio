@@ -10,13 +10,13 @@ export const personal = {
   dob: "09 August 1999",
   nationality: "Sri Lankan",
   relocate: ["UAE", "Qatar", "Saudi Arabia", "Kuwait", "Oman"],
-  summary: "Software engineer crafting scalable web applications with PHP & Laravel, paired with international IT support experience across UAE infrastructure.",
+  summary: "Software engineer crafting scalable web applications with PHP & Laravel, paired with UAE-based IT support and document control experience.",
 };
 
 export const stats = [
   { num: "4+", label: "Years", sub: "Professional experience" },
   { num: "6+", label: "Projects", sub: "Shipped end-to-end" },
-  { num: "2", label: "Roles", sub: "Dev + IT Support" },
+  { num: "3", label: "Disciplines", sub: "Dev · IT · Doc Control" },
   { num: "4", label: "Languages", sub: "EN · TA · AR · SI" },
 ];
 
@@ -32,6 +32,22 @@ export const experiences = [
       "Develop and update user-facing components in React and connect front-end interactions with back-end application logic",
       "Work across the React interface, Node.js back end, and Supabase data layer when implementing features and updating existing workflows",
       "Troubleshoot issues across the application and verify that feature updates and bug fixes work in the affected workflows",
+    ],
+  },
+  {
+    year: "2025",
+    period: "Sep 2025 — Sep 2026",
+    location: "Dubai, UAE",
+    company: "MAPA GLOBAL LLC",
+    role: "Document Controller",
+    bullets: [
+      "Owned end-to-end control of digital project documentation — filing, classification, storage, and retrieval — maintaining a structured records system with fast, reliable access",
+      "Built and maintained Microsoft Excel document registers tracking references, submission dates, revisions, and approval status for full document traceability",
+      "Administered Microsoft SharePoint document libraries — structuring project repositories, managing user access permissions, and preserving complete version history",
+      "Coordinated document submissions and distribution across departments and project stakeholders, ensuring timely circulation of updates",
+      "Enforced revision control so project teams consistently worked from the latest approved information, minimizing the risk of superseded documents in use",
+      "Produced document tracking and status reports, and supported archiving, record retrieval, and administrative coordination",
+      "Leveraged IT expertise and digital tools to streamline document organization, accessibility, and information management",
     ],
   },
   {
@@ -90,6 +106,11 @@ export const skillGroups = [
     label: "IT Support",
     skills: ["Microsoft 365", "Windows Admin", "DNS / LAN / Wi-Fi", "Endpoint Security", "Remote Support"],
     highlight: [],
+  },
+  {
+    label: "Document Control",
+    skills: ["Microsoft SharePoint", "Microsoft Excel", "Document Registers", "Revision Control", "Records Management", "Archiving & Retrieval"],
+    highlight: ["Microsoft SharePoint"],
   },
 ];
 
