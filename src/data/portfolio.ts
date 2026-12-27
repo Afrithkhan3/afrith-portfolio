@@ -15,7 +15,7 @@ export const personal = {
 
 export const stats = [
   { num: "4+", label: "Years", sub: "Professional experience" },
-  { num: "6+", label: "Projects", sub: "Shipped end-to-end" },
+  { num: "7+", label: "Projects", sub: "Shipped end-to-end" },
   { num: "3", label: "Disciplines", sub: "Dev · IT · Doc Control" },
   { num: "4", label: "Languages", sub: "EN · TA · AR · SI" },
 ];
@@ -151,6 +151,13 @@ export const projects = [
     stack: "WordPress · Elementor · PHP",
     desc: "Live WordPress project (Dec 2026): gym website with fitness program and branch listings, navigation and membership enquiry options, customized and published.",
     url: "https://xfit2.ak-tech.online/",
+  },
+  {
+    num: "07",
+    title: "Ahadhiyya MS — School Management System",
+    stack: "Laravel 13 · Livewire 4 · Tailwind CSS · MariaDB",
+    desc: "Live school management system (Dec 2026) with admin, staff and student portals: attendance, exams and results, timetables, fees, PDF and Excel reports, and self-registration with admin approval.",
+    url: "https://ahadhiya.ak-tech.online/",
   },
 ];
 
