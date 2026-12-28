@@ -4,7 +4,7 @@ export const personal = {
   title: "Software Engineer",
   email: "afrith.arf@gmail.com",
   phone: "+971 509037072",
-  linkedin: "https://linkedin.com/in/mohamedafrith-khan-7a59b1242/",
+  linkedin: "https://www.linkedin.com/in/mohamed-afrith-khan-7a59b1242/",
   github: "https://github.com/Afrithkhan3",
   location: "UAE (Visit Visa)",
   dob: "09 August 1999",
