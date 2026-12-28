@@ -64,7 +64,7 @@ export default function About() {
             ["Email", personal.email],
             ["Phone", personal.phone],
             ["GitHub", "Afrithkhan3"],
-            ["LinkedIn", "mohamedafrith-khan"],
+            ["LinkedIn", "mohamed-afrith-khan"],
           ].map(([key, val]) => (
             <div
               key={key}
