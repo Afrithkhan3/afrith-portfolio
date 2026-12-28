@@ -4,7 +4,7 @@ import { personal } from "../data/portfolio";
 const links = [
   { type: "Email", val: personal.email, href: `mailto:${personal.email}` },
   { type: "Phone", val: personal.phone, href: `tel:${personal.phone}` },
-  { type: "LinkedIn", val: "mohamedafrith-khan", href: personal.linkedin },
+  { type: "LinkedIn", val: "mohamed-afrith-khan", href: personal.linkedin },
   { type: "GitHub", val: "github.com/Afrithkhan3", href: personal.github },
 ];
 
