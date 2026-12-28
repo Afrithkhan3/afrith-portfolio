@@ -108,8 +108,9 @@ export default function Hero() {
           </motion.div>
 
           {/* Name */}
+          <h1 className="sr-only">Mohamed Afrith Khan — Full Stack Developer in Dubai, UAE</h1>
           <div className="overflow-hidden mb-2">
-            <motion.h1
+            <motion.div aria-hidden="true"
               className="font-cormorant font-light leading-none"
               style={{ fontSize: "clamp(3.5rem, 8vw, 7rem)", letterSpacing: "-0.03em" }}
               initial={{ opacity: 0, y: "110%", rotate: 4 }}
@@ -117,10 +118,10 @@ export default function Hero() {
               transition={{ duration: 1.1, delay: INTRO + 0.2, ease: [0.16, 1, 0.3, 1] }}
             >
               Mohamed
-            </motion.h1>
+            </motion.div>
           </div>
           <div className="overflow-hidden mb-2">
-            <motion.h1
+            <motion.div aria-hidden="true"
               className="font-cormorant font-light leading-none"
               style={{ fontSize: "clamp(3.5rem, 8vw, 7rem)", letterSpacing: "-0.03em" }}
               initial={{ opacity: 0, y: "110%", rotate: 4 }}
@@ -128,10 +129,10 @@ export default function Hero() {
               transition={{ duration: 1.1, delay: INTRO + 0.3, ease: [0.16, 1, 0.3, 1] }}
             >
               Afrith
-            </motion.h1>
+            </motion.div>
           </div>
           <div className="overflow-hidden mb-8">
-            <motion.h1
+            <motion.div aria-hidden="true"
               className="font-cormorant italic font-light leading-none"
               style={{
                 fontSize: "clamp(3.5rem, 8vw, 7rem)",
@@ -143,7 +144,7 @@ export default function Hero() {
               transition={{ duration: 1.1, delay: INTRO + 0.4, ease: [0.16, 1, 0.3, 1] }}
             >
               Khan
-            </motion.h1>
+            </motion.div>
           </div>
 
           {/* Rotating role line */}
