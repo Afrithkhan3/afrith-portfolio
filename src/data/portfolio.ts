@@ -159,6 +159,13 @@ export const projects = [
     desc: "Live school management system (Dec 2026) with admin, staff and student portals: attendance, exams and results, timetables, fees, PDF and Excel reports, and self-registration with admin approval.",
     url: "https://ahadhiya.ak-tech.online/",
   },
+  {
+    num: "08",
+    title: "Mohideen Jumma Masjid — Website & Management System",
+    stack: "CodeIgniter 4 · PHP · Bootstrap 5 · MySQL",
+    desc: "Bilingual English and Tamil system for a village masjid in Sri Lanka (Dec 2026): prayer times, online household registration, digital membership cards, annual dues and donations with PDF receipts, monthly statements, and permissions for each committee member.",
+    video: "/projects/masjid-demo.mp4",
+  },
 ];
 
 export const research = {

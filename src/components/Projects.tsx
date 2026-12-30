@@ -99,6 +99,17 @@ export default function Projects() {
                 Visit live site ↗
               </a>
             )}
+            {p.video && (
+              <a
+                href={p.video}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-block mt-5 text-[9px] tracking-[0.15em] uppercase"
+                style={{ fontFamily: "'JetBrains Mono',monospace", color: "var(--gold)" }}
+              >
+                Watch demo video ↗
+              </a>
+            )}
           </div>
           
         ))}
