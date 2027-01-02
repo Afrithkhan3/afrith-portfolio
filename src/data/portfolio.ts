@@ -14,7 +14,7 @@ export const personal = {
 };
 
 export const stats = [
-  { num: "3+", label: "Years", sub: "Professional experience" },
+  { num: "5+", label: "Years", sub: "Professional experience" },
   { num: "7+", label: "Projects", sub: "Shipped end-to-end" },
   { num: "3", label: "Disciplines", sub: "Dev · IT · Doc Control" },
   { num: "4", label: "Languages", sub: "EN · TA · AR · SI" },
