@@ -78,6 +78,23 @@ export const experiences = [
       "Followed modern practices including Git version control and RESTful API integration",
     ],
   },
+  {
+    year: "2021",
+    period: "Jan 2021 — Aug 2023",
+    location: "Sri Lanka — On-site",
+    company: "Agro Chemical (Pvt) Ltd",
+    role: "Data Entry Operator",
+    bullets: [
+      "Entered and maintained accurate records for a wholesale and retail fertilizer and agro-chemical business",
+      "Recorded daily sales, purchases and customer transactions, keeping data accurate and up to date",
+      "Entered and updated stock details for incoming and outgoing products to help track inventory levels",
+      "Prepared and entered invoices, bills and receipts for wholesale and retail customers",
+      "Organized and filed digital and paper records so they were easy to find",
+      "Verified entered data against original documents and corrected errors",
+      "Used Microsoft Excel and Word for records, lists and simple reports",
+      "Supported the owner and staff with daily shop administration and customer enquiries",
+    ],
+  },
 ];
 
 
