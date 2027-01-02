@@ -1,3 +1,4 @@
+import WhatsAppButton from "./components/WhatsAppButton";
 import Cursor from "./components/Cursor";
 import Preloader from "./components/Preloader";
 import ScrollProgress from "./components/ScrollProgress";
@@ -21,6 +22,7 @@ export default function App() {
       <ScrollProgress />
       <Cursor />
       <Navbar />
+      <WhatsAppButton />
       <main>
         <Hero />
         <Marquee />

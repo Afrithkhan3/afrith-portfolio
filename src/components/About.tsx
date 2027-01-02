@@ -35,13 +35,13 @@ export default function About() {
         <div ref={ref1} className="reveal space-y-5">
           {[
             <>
-              I'm a <strong className="font-normal text-text1">Software Engineer</strong> with a BSc (Hons) in Information Technology from SLIIT, combining hands-on web development experience at Bohar Solutions with international remote IT support for a Dubai-based company.
+              I'm a <strong className="font-normal text-text1">Full Stack Developer</strong> with a BSc (Hons) in Information Technology from SLIIT and over five years of professional experience across software development, IT support and document control. I currently build web applications at LankaServer, and previously worked as a Software Engineer at Bohar Solutions.
             </>,
             <>
               My stack spans the full cycle — from crafting performant <strong className="font-normal text-text1">Laravel & PHP</strong> backends to building reactive <strong className="font-normal text-text1">React.js</strong> frontends, with strong database architecture across MySQL, MongoDB, and Firebase.
             </>,
             <>
-              I've also operated on the infrastructure side — diagnosing networks, administering <strong className="font-normal text-text1">Microsoft 365</strong> environments, and keeping business-critical systems running remotely for UAE clients. This dual perspective makes me a more complete engineer.
+              In the UAE, I worked as a <strong className="font-normal text-text1">Document Controller</strong> at MAPA GLOBAL, managing document registers, SharePoint libraries and revision control. I also provided remote IT support for a Dubai-based company, covering networks, <strong className="font-normal text-text1">Microsoft 365</strong> and Windows administration. This mix of development, IT and records management makes me a well-rounded, dependable hire.
             </>,
           ].map((para, i) => (
             <p

@@ -34,7 +34,7 @@ export default function Skills() {
           className="font-light leading-relaxed"
           style={{ fontSize: "15px", color: "var(--text2)" }}
         >
-          A versatile stack built through academic projects, a software engineering internship, and real-world international IT support — covering the full cycle from architecture to deployment and infrastructure.
+          A versatile stack built through academic projects, professional software engineering roles, UAE-based IT support and document control — covering the full cycle from architecture to deployment and infrastructure.
         </p>
 
         <div className="space-y-10">
